@@ -1,0 +1,123 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #004080;
+    color: white;
+    padding: 0px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #004080;
+}
+
+p, li {
+    font-size: 1rem;
+}
+
+/* Form */
+form {
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 20px;
+
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Form Table */
+table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+td {
+    vertical-align: top;
+}
+
+td:first-child {
+    font-weight: bold;
+    width: 35%;
+}
+
+
+/* Buttons */
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: yellow;
+}
+
+footer a:hover {
+    color: white;
+}
+
+img {
+
+    height: 400px;
+}
